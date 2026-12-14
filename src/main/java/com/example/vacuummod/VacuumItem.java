@@ -2,7 +2,9 @@ package com.example.vacuummod;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 import java.util.Optional;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.ProblemReporter;
@@ -27,6 +29,7 @@ import net.minecraft.world.phys.Vec3;
 public class VacuumItem extends Item {
     private static final int MAX_MOBS = 5;
     private static final double RANGE = 6.0;
+    private static final Set<String> BLOCKED = Set.of("minecraft:ender_dragon", "minecraft:wither");
 
     public VacuumItem(Properties props) { super(props); }
 
@@ -67,7 +70,8 @@ public class VacuumItem extends Item {
     }
 
     private boolean canCapture(Mob mob) {
-        return mob.isAlive() && !mob.getType().is(ModTags.NOT_CAPTURABLE);
+        String id = BuiltInRegistries.ENTITY_TYPE.getKey(mob.getType()).toString();
+        return mob.isAlive() && !BLOCKED.contains(id);
     }
 
     private List<CompoundTag> storedMobs(ItemStack stack) {
