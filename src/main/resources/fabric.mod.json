@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "vacuummod",
+  "version": "${version}",
+  "name": "Aspiradora",
+  "description": "Una aspiradora que absorbe mobs y los guarda para lanzarlos cuando quieras.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.vacuummod.VacuumMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

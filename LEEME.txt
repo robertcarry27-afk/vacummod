@@ -1,0 +1,14 @@
+PROYECTO COMPLETO (Fabric, Minecraft 26.4, Java 25)
+
+Compilar en tu PC (necesitas JDK 25 e internet):
+  Windows:   gradlew.bat build
+  Mac/Linux: ./gradlew build
+El .jar queda en build/libs/ (usa el que NO lleva -sources).
+
+Compilar en la nube sin instalar nada:
+  1. Crea un repositorio en github.com y sube TODO el contenido de esta carpeta (incluida .github).
+  2. Pestaña "Actions" > "build" > Run workflow (o se lanza solo al subir).
+  3. Al terminar, descarga el artefacto "Artifacts" (contiene el .jar).
+
+Instalación: copia el .jar a la carpeta mods junto con Fabric Loader (0.20.1+) y Fabric API para 26.4.
+Uso: clic derecho mantenido = aspirar; Shift + clic derecho = lanzar. /give @s vacuummod:vacuum

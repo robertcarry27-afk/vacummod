@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IRI", "IHI", "III"],
+  "key": { "I": "minecraft:iron_ingot", "R": "minecraft:redstone", "H": "minecraft:hopper" },
+  "result": { "id": "vacuummod:vacuum", "count": 1 }
+}
